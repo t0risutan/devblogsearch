@@ -1,8 +1,35 @@
 {
-  "total": 127,
+  "total": 128,
   "offset": 0,
-  "limit": 127,
+  "limit": 128,
   "data": [
+    {
+      "path": "/en/publish/2026/12/code-with-confidence-typescript-definitions-for-adobe-indesign-uxp-scripting",
+      "image": "/en/publish/2026/12/media_1fc92dd468948132f371f622cef7bdd1d933c2888.png?width=1200&format=pjpg&optimize=medium",
+      "date": "",
+      "title": "Code with Confidence: TypeScript Definitions for Adobe InDesign UXP Scripting",
+      "author": "Vlad Vladila",
+      "description": "Catch typos, null errors, and wrong event names while you write, not after users hit them. Add indesign-uxp-types to any InDesign UXP script.",
+      "tags": "[\"uxp\",\"typescript\",\"javascript\",\"scripting\",\"type definitions\",\"plugins\",\"developer tools\"]",
+      "imageAlt": "VS Code flags paragraph.geometricBounds with the error: Property 'geometricBounds' does not exist on type 'Paragraph'.",
+      "robots": "",
+      "lastModified": "1796689066",
+      "Removed from Medium?": "",
+      "sortDateTimestamp": "1796601600",
+      "sortDate": "2026-12-07",
+      "sortDateTimestampLegacy": "",
+      "updatedDate": "",
+      "adobeCloud": "Creative Cloud",
+      "adobeApp": "InDesign",
+      "mediaUrl": "",
+      "metaTitle": "",
+      "shortDescription": "",
+      "newsletterPlanned": "December",
+      "newsletterPublished": "",
+      "importer": "",
+      "updateNote": "",
+      "isHeroVideo": true
+    },
     {
       "path": "/en/publish/2026/11/six-community-tools-for-faster-uxp-plugin-and-express-add-on-development",
       "image": "/en/publish/2026/11/media_1aaf74a3dbe7044c52fa78f606362acdc19115dd9.png?width=1200&format=pjpg&optimize=medium",
@@ -3460,5 +3487,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-12-06T19:54:30.325Z"
+  "generatedAt": "2026-12-08T00:25:54.401Z"
 }
