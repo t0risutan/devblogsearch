@@ -1,8 +1,35 @@
 {
-  "total": 128,
+  "total": 129,
   "offset": 0,
-  "limit": 128,
+  "limit": 129,
   "data": [
+    {
+      "path": "/en/publish/2026/12/uxp-debugger-for-vs-code-debug-plugins-and-scripts-in-your-favorite-editor",
+      "image": "/en/publish/2026/12/media_12b8a831e769c218929fc897f871393e8a7e8579e.png?width=1200&format=pjpg&optimize=medium",
+      "date": "",
+      "title": "UXP Debugger for VS Code: Debug Plugins and Scripts Without Leaving Your Favorite Editor",
+      "author": "Jaroslav Bereza",
+      "description": "Set breakpoints in your original source, inspect runtime values and CSS, and let AI agents diagnose real errors in your UXP plugins.",
+      "tags": "[\"developer tools\",\"uxp\",\"plugins\",\"debugging\",\"vs code\",\"typescript\",\"ai\"]",
+      "imageAlt": "",
+      "robots": "",
+      "lastModified": "1797287853",
+      "Removed from Medium?": "",
+      "sortDateTimestamp": "1797206400",
+      "sortDate": "2026-12-14",
+      "sortDateTimestampLegacy": "",
+      "updatedDate": "",
+      "adobeCloud": "Creative Cloud",
+      "adobeApp": "Photoshop, InDesign, Premiere, After Effects, Media Encoder",
+      "mediaUrl": "",
+      "metaTitle": "",
+      "shortDescription": "",
+      "newsletterPlanned": "December 2026",
+      "newsletterPublished": "",
+      "importer": "",
+      "updateNote": "",
+      "isHeroVideo": true
+    },
     {
       "path": "/en/publish/2026/11/six-community-tools-for-faster-uxp-plugin-and-express-add-on-development",
       "image": "/en/publish/2026/11/media_1aaf74a3dbe7044c52fa78f606362acdc19115dd9.png?width=1200&format=pjpg&optimize=medium",
@@ -40,7 +67,7 @@
       "tags": "[\"uxp\",\"typescript\",\"javascript\",\"scripting\",\"type definitions\",\"plugins\",\"developer tools\"]",
       "imageAlt": "VS Code flags paragraph.geometricBounds with the error: Property 'geometricBounds' does not exist on type 'Paragraph'.",
       "robots": "",
-      "lastModified": "1796710069",
+      "lastModified": "1796738281",
       "Removed from Medium?": "",
       "sortDateTimestamp": "1796601600",
       "sortDate": "2026-12-07",
@@ -3487,5 +3514,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-12-10T00:36:47.201Z"
+  "generatedAt": "2026-12-15T08:18:53.814Z"
 }
