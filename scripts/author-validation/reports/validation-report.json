@@ -1,13 +1,13 @@
 [
   {
-    "name": "Raymond Camden",
-    "slug": "raymond-camden",
+    "name": "Steve Kwak",
+    "slug": "steve-kwak",
     "latestArticle": {
-      "title": "Help Preview the Adobe Export and Import Form Data API",
-      "date": "2024-08-28",
-      "url": "https://blog.developer.adobe.com/en/publish/2024/07/help-preview-the-adobe-export-and-import-form-data-api"
+      "title": "How to Customize Your Adobe Creative Cloud Extension Package",
+      "date": "2018-08-21",
+      "url": "https://blog.developer.adobe.com/en/publish/2019/06/how-to-customize-your-adobe-creative-cloud-extension-package"
     },
-    "docUrl": "/en/authors/raymond-camden",
+    "docUrl": "/en/authors/steve-kwak",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
@@ -17,14 +17,14 @@
     ]
   },
   {
-    "name": "Steve Kwak",
-    "slug": "steve-kwak",
+    "name": "Raymond Camden",
+    "slug": "raymond-camden",
     "latestArticle": {
-      "title": "How to Customize Your Adobe Creative Cloud Extension Package",
-      "date": "2018-08-21",
-      "url": "https://blog.developer.adobe.com/en/publish/2019/06/how-to-customize-your-adobe-creative-cloud-extension-package"
+      "title": "Help Preview the Adobe Export and Import Form Data API",
+      "date": "2024-08-28",
+      "url": "https://blog.developer.adobe.com/en/publish/2024/07/help-preview-the-adobe-export-and-import-form-data-api"
     },
-    "docUrl": "/en/authors/steve-kwak",
+    "docUrl": "/en/authors/raymond-camden",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
@@ -68,14 +68,14 @@
     ]
   },
   {
-    "name": "Ashikka Gupta",
-    "slug": "ashikka-gupta",
+    "name": "Sharayoo Jog",
+    "slug": "sharayoo-jog",
     "latestArticle": {
-      "title": "Building an Image Search Plugin for Photoshop",
-      "date": "2021-12-31",
-      "url": "https://blog.developer.adobe.com/en/publish/2022/03/building-an-image-search-plugin-for-photoshop"
+      "title": "Check Out Our New Developer Resources, Plus a New Plugin Showcase Page on Behance",
+      "date": "2021-11-30",
+      "url": "https://blog.developer.adobe.com/en/publish/2022/09/check-out-our-new-developer-resources-plus-a-new-plugin-showcase-page-on-behance"
     },
-    "docUrl": "/en/authors/ashikka-gupta",
+    "docUrl": "/en/authors/sharayoo-jog",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
@@ -85,14 +85,14 @@
     ]
   },
   {
-    "name": "Sharayoo Jog",
-    "slug": "sharayoo-jog",
+    "name": "Ashikka Gupta",
+    "slug": "ashikka-gupta",
     "latestArticle": {
-      "title": "Check Out Our New Developer Resources, Plus a New Plugin Showcase Page on Behance",
-      "date": "2021-11-30",
-      "url": "https://blog.developer.adobe.com/en/publish/2022/09/check-out-our-new-developer-resources-plus-a-new-plugin-showcase-page-on-behance"
+      "title": "Building an Image Search Plugin for Photoshop",
+      "date": "2021-12-31",
+      "url": "https://blog.developer.adobe.com/en/publish/2022/03/building-an-image-search-plugin-for-photoshop"
     },
-    "docUrl": "/en/authors/sharayoo-jog",
+    "docUrl": "/en/authors/ashikka-gupta",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
@@ -323,14 +323,14 @@
     ]
   },
   {
-    "name": "Arun Nagpal",
-    "slug": "arun-nagpal",
+    "name": "Oleg Posyniak",
+    "slug": "oleg-posyniak",
     "latestArticle": {
-      "title": "Generative AI Capabilities in Adobe Experience Manager and Assets Collaboration",
-      "date": "2024-07-22",
-      "url": "https://blog.developer.adobe.com/en/publish/2024/07/generative-ai-capabilities-in-adobe-experience-manager-and-assets-collaboration"
+      "title": "Boosting Extensibility of Adobe Commerce with App Builder: Developer Best Practices",
+      "date": "2023-08-29",
+      "url": "https://blog.developer.adobe.com/en/publish/2023/08/boosting-extensibility-of-adobe-commerce-with-app-builder-developer-best-practices"
     },
-    "docUrl": "/en/authors/arun-nagpal",
+    "docUrl": "/en/authors/oleg-posyniak",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
@@ -340,14 +340,14 @@
     ]
   },
   {
-    "name": "Oleg Posyniak",
-    "slug": "oleg-posyniak",
+    "name": "Arun Nagpal",
+    "slug": "arun-nagpal",
     "latestArticle": {
-      "title": "Boosting Extensibility of Adobe Commerce with App Builder: Developer Best Practices",
-      "date": "2023-08-29",
-      "url": "https://blog.developer.adobe.com/en/publish/2023/08/boosting-extensibility-of-adobe-commerce-with-app-builder-developer-best-practices"
+      "title": "Generative AI Capabilities in Adobe Experience Manager and Assets Collaboration",
+      "date": "2024-07-22",
+      "url": "https://blog.developer.adobe.com/en/publish/2024/07/generative-ai-capabilities-in-adobe-experience-manager-and-assets-collaboration"
     },
-    "docUrl": "/en/authors/oleg-posyniak",
+    "docUrl": "/en/authors/arun-nagpal",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
@@ -425,14 +425,14 @@
     ]
   },
   {
-    "name": "Pat Hyde",
-    "slug": "pat-hyde",
+    "name": "Avanish Gandhi",
+    "slug": "avanish-gandhi",
     "latestArticle": {
-      "title": "How to Use the Adobe Developer App Builder Template Registry",
-      "date": "2022-07-11",
-      "url": "https://blog.developer.adobe.com/en/publish/2022/11/how-to-use-the-adobe-developer-app-builder-template-registry"
+      "title": "Introducing a New Developer Distribution Portal for Listing UXP Plugins in the Creative Cloud Marketplace",
+      "date": "2023-02-23",
+      "url": "https://blog.developer.adobe.com/en/publish/2023/03/introducing-a-new-developer-distribution-portal-for-listing-uxp-plugins-in-the-creative-cloud-marketplace"
     },
-    "docUrl": "/en/authors/pat-hyde",
+    "docUrl": "/en/authors/avanish-gandhi",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
@@ -442,14 +442,14 @@
     ]
   },
   {
-    "name": "Avanish Gandhi",
-    "slug": "avanish-gandhi",
+    "name": "Pat Hyde",
+    "slug": "pat-hyde",
     "latestArticle": {
-      "title": "Introducing a New Developer Distribution Portal for Listing UXP Plugins in the Creative Cloud Marketplace",
-      "date": "2023-02-23",
-      "url": "https://blog.developer.adobe.com/en/publish/2023/03/introducing-a-new-developer-distribution-portal-for-listing-uxp-plugins-in-the-creative-cloud-marketplace"
+      "title": "How to Use the Adobe Developer App Builder Template Registry",
+      "date": "2022-07-11",
+      "url": "https://blog.developer.adobe.com/en/publish/2022/11/how-to-use-the-adobe-developer-app-builder-template-registry"
     },
-    "docUrl": "/en/authors/avanish-gandhi",
+    "docUrl": "/en/authors/pat-hyde",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
